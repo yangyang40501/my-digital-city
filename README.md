@@ -172,12 +172,9 @@ node server.js
 
 ## 12. 成果展示
 
-(docs/screenshota/01-home.png)
-(docs/screenshota/02-home.png)
-(docs/screenshota/03-home.png)
-
-上傳圖片後，可用 Markdown 插入，例如 `![城市首頁](docs/screenshots/01-home.png)`。
-
+![照片說明](docs/screenshots/01-home.png)
+![照片說明](docs/screenshots/02-home.png)
+![照片說明](docs/screenshots/03-home.png)
 
 ## 功能測試與驗收結果
 
